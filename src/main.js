@@ -174,6 +174,12 @@ function cardTemplate(e) {
   const speakEnBtn = e.english
     ? `<button class="icon-btn act-speak-en" title="${s.speakEn}" aria-label="${s.speakEn}">🔊<small>EN</small></button>`
     : "";
+  // Only phrases this user added (stored locally) can be edited or deleted.
+  const ownerBtns =
+    e.source === "imported"
+      ? `<button class="icon-btn act-edit" title="${s.edit}" aria-label="${s.edit}">✏️</button>
+      <button class="icon-btn act-delete" title="${s.delete}" aria-label="${s.delete}">🗑️</button>`
+      : "";
   card.innerHTML = `
     <button class="fav-corner act-fav ${fav ? "is-fav" : ""}" title="${s.favorite}" aria-label="${s.favorite}">${fav ? "⭐" : "☆"}</button>
     <div class="card-main">
@@ -190,6 +196,7 @@ function cardTemplate(e) {
       <button class="icon-btn act-speak-zh" title="${s.speakZh}" aria-label="${s.speakZh}">🔊<small>中</small></button>
       <button class="icon-btn act-speak-ar" title="${s.speakAr}" aria-label="${s.speakAr}">🔊<small>ع</small></button>
       ${speakEnBtn}
+      ${ownerBtns}
     </div>`;
 
   card.querySelector(".card-main").addEventListener("click", () => openBig(e));
@@ -208,6 +215,14 @@ function cardTemplate(e) {
   card.querySelector(".act-fav").addEventListener("click", (ev) => {
     ev.stopPropagation();
     toggleFav(e.id);
+  });
+  card.querySelector(".act-edit")?.addEventListener("click", (ev) => {
+    ev.stopPropagation();
+    openAdd(e);
+  });
+  card.querySelector(".act-delete")?.addEventListener("click", (ev) => {
+    ev.stopPropagation();
+    deleteImported(e.id);
   });
   return card;
 }
@@ -395,8 +410,13 @@ function closeBig() {
 /* ------------------------------------------------------------------ *
  * Add phrase (in-app, by any user — saved to local storage)
  * ------------------------------------------------------------------ */
-function openAdd() {
+function openAdd(editEntry = null) {
   const s = S();
+  // When editing, `editEntry` is the phrase being changed; otherwise it's a
+  // fresh add. Only user-added (imported) phrases are ever passed here to edit.
+  state.editingId = editEntry ? editEntry.id : null;
+  els.addTitle.textContent = editEntry ? s.editTitle : s.addTitle;
+
   // category options: every known/available category + "imported"
   const cats = new Set(["imported", ...availableCategories(), ...Object.keys(CATEGORY_META)]);
   els.fCategory.innerHTML = "";
@@ -406,7 +426,7 @@ function openAdd() {
     o.textContent = `${categoryIcon(c)} ${categoryLabel(c, state.uiLang)}`;
     els.fCategory.appendChild(o);
   }
-  els.fCategory.value = "imported";
+  els.fCategory.value = editEntry ? editEntry.category : "imported";
 
   els.fType.innerHTML = "";
   for (const t of ["word", "phrase", "question", "answer"]) {
@@ -415,19 +435,20 @@ function openAdd() {
     o.textContent = typeLabel(t, state.uiLang);
     els.fType.appendChild(o);
   }
-  els.fType.value = "phrase";
+  els.fType.value = editEntry ? editEntry.type : "phrase";
 
-  els.fArabic.value = "";
-  els.fChinese.value = "";
-  els.fEnglish.value = "";
-  els.fPinyin.value = "";
-  els.fTags.value = "";
+  els.fArabic.value = editEntry ? editEntry.arabic : "";
+  els.fChinese.value = editEntry ? editEntry.chinese : "";
+  els.fEnglish.value = editEntry ? editEntry.english || "" : "";
+  els.fPinyin.value = editEntry ? editEntry.pinyin || "" : "";
+  els.fTags.value = editEntry ? (editEntry.tags || []).join(", ") : "";
   els.addModal.hidden = false;
   document.body.classList.add("no-scroll");
   els.fArabic.focus();
 }
 function closeAdd() {
   els.addModal.hidden = true;
+  state.editingId = null;
   document.body.classList.remove("no-scroll");
 }
 
@@ -438,8 +459,9 @@ function saveAdd() {
     alert(S().needArZh);
     return;
   }
+  const editingId = state.editingId;
   const entry = {
-    id: `user-${Date.now()}-${Math.floor(Math.random() * 1e4)}`,
+    id: editingId || `user-${Date.now()}-${Math.floor(Math.random() * 1e4)}`,
     category: els.fCategory.value || "imported",
     type: els.fType.value || "phrase",
     arabic,
@@ -453,11 +475,19 @@ function saveAdd() {
   };
 
   const existing = loadJSON(LS.imported, []);
-  const seen = new Set([
-    ...data.entries.map(dedupeKey),
-    ...existing.map(dedupeKey),
-  ]);
-  if (!seen.has(dedupeKey(entry))) existing.push(entry);
+  if (editingId) {
+    // Replace the edited entry in place.
+    const i = existing.findIndex((e) => e.id === editingId);
+    if (i !== -1) existing[i] = entry;
+    else existing.push(entry);
+  } else {
+    // New phrase — skip only if it duplicates something already present.
+    const seen = new Set([
+      ...data.entries.map(dedupeKey),
+      ...existing.map(dedupeKey),
+    ]);
+    if (!seen.has(dedupeKey(entry))) existing.push(entry);
+  }
   saveJSON(LS.imported, existing);
 
   state.entries = buildEntries();
@@ -465,7 +495,20 @@ function saveAdd() {
   renderTypeFilter();
   renderResults();
   closeAdd();
-  toast(S().added);
+  toast(editingId ? S().updated : S().added);
+}
+
+function deleteImported(id) {
+  if (!confirm(S().confirmDelete)) return;
+  const existing = loadJSON(LS.imported, []).filter((e) => e.id !== id);
+  saveJSON(LS.imported, existing);
+  state.favorites.delete(id);
+  saveJSON(LS.favorites, [...state.favorites]);
+  state.entries = buildEntries();
+  renderChips();
+  renderTypeFilter();
+  renderResults();
+  toast(S().deleted);
 }
 
 /* ------------------------------------------------------------------ *
@@ -793,7 +836,7 @@ function init() {
   );
   els.exportBtn.addEventListener("click", exportImported);
 
-  els.addFab.addEventListener("click", openAdd);
+  els.addFab.addEventListener("click", () => openAdd());
   els.addCancel.addEventListener("click", closeAdd);
   els.addSave.addEventListener("click", saveAdd);
   els.addModal.addEventListener("click", (e) => {
