@@ -1,0 +1,36 @@
+type	arabic	chinese	english	pinyin	tags
+phrase	مرحباً	你好	Hello	nǐ hǎo	greeting
+phrase	شكراً	谢谢	Thanks	xièxie	greeting
+phrase	عفواً	不客气	You're welcome	bú kèqi	greeting
+phrase	من فضلك	请	please	qǐng	greeting
+phrase	آسف	对不起	sorry	duìbuqǐ	greeting
+phrase	نعم	是	yes	shì	basic
+phrase	لا	不是	no	bú shì	basic
+phrase	حسناً	好的	OK	hǎo de	basic
+phrase	لا مشكلة	没问题	no problem	méi wèntí	basic
+question	كم الثمن؟	多少钱？	How much?	duōshǎo qián?	price
+question	أين ...؟	在哪里？	Where?	zài nǎlǐ?	direction
+question	أين دورة المياه؟	洗手间在哪里？	Where are the restrooms?	xǐshǒujiān zài nǎlǐ?	toilet
+phrase	أريد الذهاب إلى هنا	我要去这里	I want to go here	wǒ yào qù zhèlǐ	taxi,direction
+phrase	توقف هنا من فضلك	请在这里停	Stop here, please	qǐng zài zhèlǐ tíng	taxi
+question	ما هي كلمة سر الواي فاي؟	wifi密码是多少？	What is the wifi password?	wifi mìmǎ shì duōshǎo?	wifi
+phrase	انتظر لحظة	等一下	Wait a moment	děng yíxià	basic
+phrase	أنا تائه	我迷路了	I'm lost	wǒ mílù le	help
+phrase	ساعدني من فضلك	请帮我	Please help me	qǐng bāng wǒ	help
+phrase	اتصل بالشرطة	请叫警察	please call the police	qǐng jiào jǐngchá	emergency
+phrase	أحتاج طبيباً	我需要看医生	i need to see a doctor	wǒ xūyào kàn yīshēng	emergency
+phrase	أين أقرب مستشفى؟	最近的医院在哪里？	Where is the nearest hospital?	zuìjìn de yīyuàn zài nǎlǐ?	emergency
+word	واحد	一	one	yī	number
+word	اثنان	二	two	èr	number
+word	ثلاثة	三	three	sān	number
+word	أربعة	四	Four	sì	number
+word	خمسة	五	five	wǔ	number
+word	عشرة	十	ten	shí	number
+word	مئة	一百	one hundred	yìbǎi	number
+word	ألف	一千	one thousand	yìqiān	number
+word	عشرة آلاف	一万	ten thousand	yíwàn	number
+question	هل يمكنك كتابة الرقم؟	可以把数字写下来吗？	Can you write the numbers down?	kěyǐ bǎ shùzì xiě xiàlái ma?	number,help
+phrase	اليوم	今天	today	jīntiān	time
+phrase	غداً	明天	tomorrow	míngtiān	time
+phrase	الآن	现在	Now	xiànzài	time
+question	كم الساعة؟	几点了？	What time is it?	jǐ diǎn le?	time

@@ -1,0 +1,31 @@
+type	arabic	chinese	english	pinyin	tags
+question	كم الحد الأدنى للطلب؟	最小起订量是多少？	What is the minimum order quantity?	zuìxiǎo qǐdìngliàng shì duōshǎo?	moq
+question	كم تستغرق مدة الإنتاج؟	生产周期需要多久？	How long does the production cycle take?	shēngchǎn zhōuqī xūyào duōjiǔ?	lead time
+question	هل يمكنني زيارة خط الإنتاج؟	我可以参观生产线吗？	Can I visit the production line?	wǒ kěyǐ cānguān shēngchǎnxiàn ma?	tour
+question	هل يمكنني رؤية المصنع؟	我可以看看工厂吗？	Can I see the factory?	wǒ kěyǐ kànkan gōngchǎng ma?	tour
+phrase	أريد أن أرى عينة	我想看样品	I want to see samples	wǒ xiǎng kàn yàngpǐn	samples
+question	هل يمكنكم إرسال عينة؟	可以寄样品吗？	Can I send samples?	kěyǐ jì yàngpǐn ma?	samples
+question	كم سعر العينة؟	样品费多少？	How much is the sample fee?	yàngpǐn fèi duōshǎo?	samples,price
+question	هل يمكنكم التصنيع حسب الطلب؟	可以定制吗？	Can it be customized?	kěyǐ dìngzhì ma?	custom
+question	هل يمكن تغيير اللون؟	可以改颜色吗？	Can the color be changed?	kěyǐ gǎi yánsè ma?	custom
+question	هل يمكن تغيير المقاس؟	可以改尺寸吗？	Can the size be changed?	kěyǐ gǎi chǐcùn ma?	custom,size
+question	هل يمكن وضع شعاري على المنتج؟	可以印我的logo吗？	Can you print my logo?	kěyǐ yìn wǒ de logo ma?	custom,branding
+question	ما هي نسبة العيوب المسموحة؟	次品率是多少？	What is the defective rate?	cìpǐnlǜ shì duōshǎo?	quality
+phrase	هذه الجودة غير كافية	这个质量不够好	This quality is not good enough	zhège zhìliàng bùgòu hǎo	quality
+phrase	أحتاج جودة أفضل	我需要更好的质量	I need better quality	wǒ xūyào gèng hǎo de zhìliàng	quality
+question	هل يوجد ضمان للجودة؟	有质量保证吗？	Is there quality guarantee?	yǒu zhìliàng bǎozhèng ma?	quality,warranty
+question	كم الكمية الموجودة في المخزون؟	库存有多少？	How much inventory is there?	kùcún yǒu duōshǎo?	stock
+question	هل البضاعة جاهزة؟	货现成的吗？	Is it ready-made?	huò xiànchéng de ma?	stock
+question	متى يمكن الشحن؟	什么时候可以发货？	When can it be shipped?	shénme shíhou kěyǐ fāhuò?	shipping
+question	كيف يتم التغليف؟	怎么包装？	How to package?	zěnme bāozhuāng?	packaging
+question	كم قطعة في الكرتون؟	一箱多少个？	How many per box?	yì xiāng duōshǎo gè?	packaging
+question	ما هو حجم الحاوية؟	一个柜能装多少？	How much can one cabinet hold?	yí gè guì néng zhuāng duōshǎo?	shipping,container
+question	هل لديكم شهادات؟	你们有证书吗？	Do you have a certificate?	nǐmen yǒu zhèngshū ma?	certificate
+question	هل أنتم المصنع أم وسيط؟	你们是工厂还是中间商？	Are you a factory or a middleman?	nǐmen shì gōngchǎng háishi zhōngjiānshāng?	factory,trade
+question	كم عدد العمال لديكم؟	你们有多少工人？	How many workers do you have?	nǐmen yǒu duōshǎo gōngrén?	factory
+question	هل تصدّرون إلى السعودية؟	你们出口到沙特吗？	Do you export to Saudi Arabia?	nǐmen chūkǒu dào Shātè ma?	export,ksa
+phrase	أريد جولة كاملة في المصنع	我想完整参观工厂	I want to visit the factory in full	wǒ xiǎng wánzhěng cānguān gōngchǎng	tour
+phrase	أرني أحدث الموديلات	给我看最新的款式	Show me the latest styles	gěi wǒ kàn zuìxīn de kuǎnshì	models
+phrase	هذا الموديل يعجبني	我喜欢这个款式	I like this style	wǒ xǐhuan zhège kuǎnshì	models
+question	هل يمكن إنتاج كمية تجريبية أولاً؟	可以先做小批量试单吗？	Can I make a small batch trial order first?	kěyǐ xiān zuò xiǎo pīliàng shìdān ma?	trial,order
+phrase	أريد التحقق قبل الشحن	发货前我要验货	I want to inspect the goods before shipping	fāhuò qián wǒ yào yànhuò	inspection

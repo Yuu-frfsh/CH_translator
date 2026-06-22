@@ -1,0 +1,21 @@
+type	arabic	chinese	english	pinyin	tags
+phrase	أنا من المملكة العربية السعودية	我来自沙特阿拉伯	I'm from Saudi Arabia	wǒ láizì Shātè Ālābó	ksa,intro
+phrase	أنا سعودي	我是沙特人	I am Saudi	wǒ shì Shātè rén	ksa,intro
+phrase	لا أتكلم الصينية	我不会说中文	I don't speak Chinese	wǒ bú huì shuō zhōngwén	language
+phrase	أتكلم العربية والإنجليزية	我说阿拉伯语和英语	I speak Arabic and English	wǒ shuō Ālābóyǔ hé Yīngyǔ	language
+question	هل تتكلم الإنجليزية؟	你会说英语吗？	do you speak english?	nǐ huì shuō Yīngyǔ ma?	language
+question	هل يوجد أحد يتكلم الإنجليزية؟	有人会说英语吗？	Does someone there speak English?	yǒu rén huì shuō Yīngyǔ ma?	language
+phrase	أستخدم تطبيق ترجمة	我用翻译软件	I use translation software	wǒ yòng fānyì ruǎnjiàn	language
+phrase	من فضلك اكتب ذلك	请写下来	please write it down	qǐng xiě xiàlái	language
+phrase	من فضلك اكتب السعر	请把价格写下来	Please write down the price	qǐng bǎ jiàgé xiě xiàlái	price,language
+phrase	من فضلك تكلم ببطء	请说慢一点	please speak slower	qǐng shuō màn yìdiǎn	language
+phrase	من فضلك أعد مرة أخرى	请再说一遍	please say it again	qǐng zài shuō yí biàn	language
+phrase	لم أفهم	我没听懂	I didn't understand	wǒ méi tīng dǒng	language
+phrase	لحظة من فضلك	请稍等	please wait	qǐng shāo děng	general
+phrase	أنا هنا للعمل	我来这里出差	I'm here on business	wǒ lái zhèlǐ chūchāi	business
+phrase	أنا مشترٍ من السعودية	我是来自沙特的买家	I am a buyer from Saudi Arabia	wǒ shì láizì Shātè de mǎijiā	business,ksa
+phrase	أبحث عن مورد	我在找供应商	I'm looking for suppliers	wǒ zài zhǎo gōngyìngshāng	business
+phrase	سعدت بلقائك	很高兴认识你	Nice to meet you	hěn gāoxìng rènshi nǐ	greeting
+phrase	هذه بطاقتي	这是我的名片	This is my business card	zhè shì wǒ de míngpiàn	business
+question	هل يمكننا التواصل عبر واتساب؟	我们可以用WhatsApp联系吗？	Can we contact via WhatsApp?	wǒmen kěyǐ yòng WhatsApp liánxì ma?	contact
+question	ما هو رقم الوي تشات؟	你的微信号是多少？	What is your WeChat ID?	nǐ de Wēixìn hào shì duōshǎo?	contact,wechat

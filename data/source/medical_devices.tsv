@@ -1,0 +1,25 @@
+type	arabic	chinese	english	pinyin	tags
+word	أجهزة طبية	医疗器械	medical device	yīliáo qìxiè	device
+word	كرسي متحرك	轮椅	wheelchair	lúnyǐ	wheelchair
+word	سرير مستشفى	病床	hospital bed	bìngchuáng	bed
+word	سرير طبي كهربائي	电动护理床	Electric nursing bed	diàndòng hùlǐ chuáng	bed
+word	طاولة فحص	检查床	examination bed	jiǎnchá chuáng	table
+word	عكاز / مشاية	助行器	walking aid	zhùxíngqì	walker
+word	جهاز قياس الضغط	血压计	sphygmomanometer	xuèyājì	monitor
+word	جهاز قياس السكر	血糖仪	blood glucose meter	xuètángyí	monitor
+word	كمامة طبية	医用口罩	medical mask	yīyòng kǒuzhào	mask
+word	قفازات طبية	医用手套	medical gloves	yīyòng shǒutào	gloves
+question	هل المنتج حاصل على شهادة CE؟	有CE认证吗？	Is there CE certification?	yǒu CE rènzhèng ma?	certificate,ce
+question	هل لديكم شهادة ISO؟	有ISO认证吗？	Is there ISO certification?	yǒu ISO rènzhèng ma?	certificate,iso
+question	هل المنتج مسجّل لدى FDA؟	有FDA注册吗？	Is it FDA registered?	yǒu FDA zhùcè ma?	certificate,fda
+question	هل يمكنكم تقديم الوثائق التنظيمية؟	可以提供注册文件吗？	Can you provide registration documents?	kěyǐ tígōng zhùcè wénjiàn ma?	certificate,docs
+question	ما هي مدة الضمان؟	保修期多久？	How long is the warranty period?	bǎoxiūqī duōjiǔ?	warranty
+question	هل تتوفر قطع الغيار؟	有配件吗？	Are there any accessories?	yǒu pèijiàn ma?	parts
+question	هل يوجد دليل استخدام؟	有说明书吗？	Is there a manual?	yǒu shuōmíngshū ma?	manual
+question	هل الدليل متوفر بالإنجليزية؟	说明书有英文版吗？	Is the manual available in English?	shuōmíngshū yǒu Yīngwén bǎn ma?	manual,language
+question	كيف يتم التعقيم؟	怎么消毒？	How to disinfect?	zěnme xiāodú?	sterilize
+question	هل المنتج آمن للاستخدام الطبي؟	产品符合医疗安全标准吗？	Does the product meet medical safety standards?	chǎnpǐn fúhé yīliáo ānquán biāozhǔn ma?	safety
+question	هل يحتاج المنتج إلى صيانة؟	需要维护吗？	Does it require maintenance?	xūyào wéihù ma?	maintenance
+question	هل تقدمون تدريباً على الاستخدام؟	提供使用培训吗？	Is usage training provided?	tígōng shǐyòng péixùn ma?	training
+phrase	أحتاج المواصفات الفنية الكاملة	我需要完整的技术参数	I need complete technical parameters	wǒ xūyào wánzhěng de jìshù cānshù	specs
+question	هل المنتج معتمد للاستيراد إلى السعودية؟	产品可以进口到沙特吗？	Can products be imported into Saudi Arabia?	chǎnpǐn kěyǐ jìnkǒu dào Shātè ma?	import,ksa

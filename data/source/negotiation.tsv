@@ -1,0 +1,22 @@
+type	arabic	chinese	english	pinyin	tags
+question	كم السعر للقطعة؟	单价多少？	What's the unit price?	dānjià duōshǎo?	price
+question	ما هو أفضل سعر لديك؟	最低价是多少？	What's the lowest price?	zuìdī jià shì duōshǎo?	price,best
+phrase	السعر مرتفع جداً	太贵了	too expensive	tài guì le	price
+phrase	هذا أغلى من اللازم	这个价格太高了	This price is too high	zhège jiàgé tài gāo le	price
+question	هل يمكن تخفيض السعر؟	能便宜点吗？	Can it be cheaper?	néng piányi diǎn ma?	discount
+question	هل يمكن أن تعطيني سعراً أفضل؟	能给个更好的价格吗？	Can you give me a better price?	néng gěi gè gèng hǎo de jiàgé ma?	discount
+question	هل يوجد خصم للكميات الكبيرة؟	量大有折扣吗？	Are there any discounts for large quantities?	liàng dà yǒu zhékòu ma?	discount,volume
+phrase	إذا طلبت كمية أكبر، أريد سعراً أقل	如果我多订，价格要更低	If I order more, the price will be lower	rúguǒ wǒ duō dìng, jiàgé yào gèng dī	discount,volume
+question	هل يمكنك إعطائي خصم 10%؟	能打九折吗？	Can I get a 10% discount?	néng dǎ jiǔ zhé ma?	discount,note-9折-means-10%off
+question	هل يمكنك إعطائي خصم 20%؟	能打八折吗？	Can I get a 20% discount?	néng dǎ bā zhé ma?	discount,note-8折-means-20%off
+phrase	اجعلها رقماً مستديراً	给我抹个零头吧	Give me a change	gěi wǒ mǒ gè língtóu ba	discount
+phrase	هذا السعر خارج ميزانيتي	这个价格超出我的预算	This price is beyond my budget	zhège jiàgé chāochū wǒ de yùsuàn	budget
+phrase	مورد آخر أعطاني سعراً أقل	别的供应商给我更低的价格	Another supplier gave me a lower price	bié de gōngyìngshāng gěi wǒ gèng dī de jiàgé	competition
+phrase	إذا كان السعر جيداً سأطلب بانتظام	价格好的话我会长期订货	If the price is good, I will place a long-term order.	jiàgé hǎo dehuà wǒ huì chángqī dìnghuò	relationship
+question	هل السعر يشمل الشحن؟	价格含运费吗？	Does the price include shipping?	jiàgé hán yùnfèi ma?	shipping
+question	هل السعر يشمل الضريبة؟	价格含税吗？	Is tax included?	jiàgé hán shuì ma?	tax
+phrase	أحتاج عينة قبل أن أقرر	下单前我需要样品	I need samples before placing an order	xiàdān qián wǒ xūyào yàngpǐn	samples
+phrase	دعني أفكر في الأمر	让我考虑一下	let me think about it	ràng wǒ kǎolǜ yíxià	time
+phrase	اتفقنا	成交	make a deal	chéngjiāo	deal
+phrase	هذا مقبول	可以接受	acceptable	kěyǐ jiēshòu	deal
+phrase	أعطني سعرك النهائي	给我你的最终价格	give me your final price	gěi wǒ nǐ de zuìzhōng jiàgé	price,final

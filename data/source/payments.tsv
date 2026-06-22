@@ -1,0 +1,26 @@
+type	arabic	chinese	english	pinyin	tags
+question	ما هي طرق الدفع المتاحة؟	付款方式有哪些？	What are the payment methods?	fùkuǎn fāngshì yǒu nǎxiē?	payment
+question	هل تقبلون التحويل البنكي؟	接受银行转账吗？	Do you accept bank transfer?	jiēshòu yínháng zhuǎnzhàng ma?	payment,transfer
+question	هل تقبلون الحوالة البرقية؟	接受电汇吗？	Do you accept wire transfers?	jiēshòu diànhuì ma?	payment,tt
+question	هل تقبلون الاعتماد المستندي؟	接受信用证吗？	Do you accept letters of credit?	jiēshòu xìnyòngzhèng ma?	payment,lc
+word	حوالة برقية	电汇	wire transfer	diànhuì	tt
+word	اعتماد مستندي	信用证	letter of credit	xìnyòngzhèng	lc
+word	تحويل بنكي	银行转账	bank transfer	yínháng zhuǎnzhàng	transfer
+word	عربون / دفعة مقدمة	定金	deposit	dìngjīn	deposit
+word	المبلغ المتبقي	尾款	balance payment	wěikuǎn	balance
+phrase	أدفع 30% مقدماً والباقي قبل الشحن	30%定金，发货前付尾款	30% deposit, balance payment before delivery	bǎifēnzhī sānshí dìngjīn, fāhuò qián fù wěikuǎn	terms
+question	كم نسبة العربون المطلوب؟	定金要付多少？	How much is the deposit?	dìngjīn yào fù duōshǎo?	deposit
+question	هل يمكنني الدفع بالدولار الأمريكي؟	可以用美元付款吗？	Can I pay in US dollars?	kěyǐ yòng měiyuán fùkuǎn ma?	usd
+word	دولار أمريكي	美元	Dollar	měiyuán	usd
+word	يوان صيني	人民币	RMB	rénmínbì	rmb
+question	ما هو سعر الصرف؟	汇率是多少？	What is the exchange rate?	huìlǜ shì duōshǎo?	rate
+question	ما هي بيانات حسابكم البنكي؟	你们的银行账户信息是什么？	What is your bank account information?	nǐmen de yínháng zhànghù xìnxī shì shénme?	bank
+question	ما هو رمز السويفت الخاص بكم؟	你们的SWIFT代码是多少？	What is your SWIFT code?	nǐmen de SWIFT dàimǎ shì duōshǎo?	swift
+phrase	أحتاج فاتورة مبدئية	我需要形式发票	I need a pro forma invoice	wǒ xūyào xíngshì fāpiào	invoice,pi
+phrase	أحتاج فاتورة رسمية	我需要正式发票	I need an official invoice	wǒ xūyào zhèngshì fāpiào	invoice
+question	متى يجب دفع المبلغ المتبقي؟	尾款什么时候付？	When is the balance due?	wěikuǎn shénme shíhou fù?	balance
+phrase	سأدفع بعد فحص البضاعة	验货后我再付款	I will pay after inspecting the goods	yànhuò hòu wǒ zài fùkuǎn	inspection
+phrase	أرسل لي تفاصيل الدفع كتابة	请把付款信息写给我	Please write me your payment information	qǐng bǎ fùkuǎn xìnxī xiě gěi wǒ	bank
+phrase	أكدت التحويل	我已经转账了	I have already transferred the money	wǒ yǐjīng zhuǎnzhàng le	confirm
+question	هل استلمتم الدفعة؟	你们收到款了吗？	Have you received the payment?	nǐmen shōudào kuǎn le ma?	confirm
+phrase	التحويل الدولي يستغرق بضعة أيام	国际转账需要几天	How many days does an international transfer take?	guójì zhuǎnzhàng xūyào jǐ tiān	transfer,note

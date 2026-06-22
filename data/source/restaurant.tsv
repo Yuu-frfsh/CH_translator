@@ -1,0 +1,33 @@
+type	arabic	chinese	english	pinyin	tags
+question	هل هذا حلال؟	这是清真的吗？	Is this halal?	zhè shì qīngzhēn de ma?	halal
+phrase	أنا مسلم	我是穆斯林	I am Muslim	wǒ shì Mùsīlín	halal
+phrase	لا آكل لحم الخنزير	我不吃猪肉	I don't eat pork	wǒ bù chī zhūròu	halal,pork
+phrase	بدون لحم خنزير	不要猪肉	No pork	bùyào zhūròu	halal,pork
+phrase	بدون كحول	不要酒	No wine	bùyào jiǔ	halal,alcohol
+question	هل يوجد مطعم حلال قريب؟	附近有清真餐厅吗？	Are there any halal restaurants nearby?	fùjìn yǒu qīngzhēn cāntīng ma?	halal
+word	طعام حلال	清真食品	halal food	qīngzhēn shípǐn	halal
+phrase	أريد قائمة الطعام	我要菜单	I want menu	wǒ yào càidān	menu
+question	ماذا توصي؟	有什么推荐？	Any recommendations?	yǒu shénme tuījiàn?	menu
+phrase	أريد هذا	我要这个	I want this	wǒ yào zhège	order
+phrase	بدون حار	不要辣	Not spicy	bùyào là	spicy
+phrase	قليل الحرارة	微辣	slightly spicy	wēi là	spicy
+word	دجاج	鸡肉	chicken	jīròu	food
+word	لحم بقري	牛肉	beef	niúròu	food
+word	سمك	鱼	fish	yú	food
+word	خضار	蔬菜	vegetable	shūcài	food
+word	أرز	米饭	rice	mǐfàn	food
+word	معكرونة / نودلز	面条	Noodle	miàntiáo	food
+word	خبز	馒头	Steamed bun	mántou	food
+word	بيض	鸡蛋	egg	jīdàn	food
+phrase	أنا نباتي	我吃素	I am vegetarian	wǒ chī sù	vegetarian
+phrase	ماء من فضلك	请给我水	please give me water	qǐng gěi wǒ shuǐ	drink
+phrase	ماء ساخن	热水	hot water	rè shuǐ	drink
+phrase	بدون ثلج	不要冰	No ice	bùyào bīng	drink
+word	شاي	茶	Tea	chá	drink
+word	قهوة	咖啡	coffee	kāfēi	drink
+phrase	الحساب من فضلك	买单	Pay the bill	mǎidān	bill
+question	كم الحساب؟	多少钱？	How much?	duōshǎo qián?	bill,price
+question	هل يمكن الدفع بالبطاقة؟	可以刷卡吗？	Can I pay by credit card?	kěyǐ shuākǎ ma?	pay
+phrase	لذيذ جداً	很好吃	Very delicious	hěn hǎochī	compliment
+phrase	أنا ممتلئ، شكراً	我吃饱了，谢谢	I'm full, thank you	wǒ chī bǎo le, xièxie	full
+question	أين دورة المياه؟	洗手间在哪里？	Where are the restrooms?	xǐshǒujiān zài nǎlǐ?	toilet

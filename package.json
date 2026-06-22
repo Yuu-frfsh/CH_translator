@@ -1,0 +1,20 @@
+{
+  "name": "phrasebook-ar-zh",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Arabic ⇄ Chinese business-trip phrasebook (offline-first PWA)",
+  "scripts": {
+    "data": "node scripts/build-data.js",
+    "seed:en": "node scripts/seed-english.js",
+    "icons": "node scripts/gen-icons.js",
+    "predev": "npm run data",
+    "dev": "vite",
+    "build": "npm run data && vite build",
+    "preview": "vite preview --host"
+  },
+  "devDependencies": {
+    "vite": "^5.4.0",
+    "vite-plugin-pwa": "^0.20.5"
+  }
+}

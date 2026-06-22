@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#0d9488" />
+    <meta name="description" content="دليل عبارات عربي ⇄ صيني لرحلة عمل" />
+    <title>عربي ⇄ 中文 · دليل العبارات</title>
+  </head>
+  <body>
+    <div id="app">
+      <section id="translator" class="translator">
+        <div class="tr-langs">
+          <select id="tr-from" class="tr-lang" aria-label="from"></select>
+          <button id="tr-swap" class="icon-btn" aria-label="swap">⇄</button>
+          <select id="tr-to" class="tr-lang" aria-label="to"></select>
+        </div>
+        <div class="tr-io">
+          <textarea id="tr-input" rows="2"></textarea>
+          <button id="tr-input-speak" class="icon-btn tr-mini" aria-label="listen">🔊</button>
+        </div>
+        <div id="tr-output" class="tr-output" hidden>
+          <div class="tr-result-wrap">
+            <div id="tr-result" class="tr-result"></div>
+            <div id="tr-roman" class="tr-roman"></div>
+            <div id="tr-note" class="tr-note"></div>
+          </div>
+          <div class="tr-out-actions">
+            <button id="tr-output-speak" class="icon-btn tr-mini" aria-label="listen">🔊</button>
+            <button id="tr-output-copy" class="icon-btn tr-mini" aria-label="copy">📋</button>
+          </div>
+        </div>
+      </section>
+
+      <header class="app-header">
+        <div class="title-row">
+          <h1 id="app-title">عربي ⇄ 中文</h1>
+          <div class="title-actions">
+            <button id="lang-toggle" class="icon-btn" aria-label="language">中</button>
+            <button id="theme-toggle" class="icon-btn" aria-label="theme">🌙</button>
+          </div>
+        </div>
+
+        <div class="search-row">
+          <input
+            id="search"
+            type="search"
+            inputmode="search"
+            autocomplete="off"
+            aria-label="search"
+          />
+          <button id="clear-search" class="icon-btn" aria-label="clear">✕</button>
+        </div>
+
+        <div id="type-filter" class="type-filter" role="tablist"></div>
+        <div id="category-chips" class="chips"></div>
+
+        <div class="toolbar">
+          <button id="fav-filter" class="text-btn" aria-pressed="false">⭐ <span id="fav-label"></span></button>
+          <span id="result-count" class="result-count"></span>
+          <div class="toolbar-spacer"></div>
+          <button id="export-btn" class="text-btn">⬇️ <span id="export-label"></span></button>
+        </div>
+      </header>
+
+      <main id="results" class="results" aria-live="polite"></main>
+
+      <div id="empty" class="empty" hidden>
+        <p id="empty-title"></p>
+        <p id="empty-hint" class="muted"></p>
+      </div>
+    </div>
+
+    <!-- Floating "add phrase" button -->
+    <button id="add-fab" class="fab" aria-label="add">＋</button>
+
+    <!-- Add-phrase modal -->
+    <div id="add-modal" class="modal" hidden>
+      <div class="modal-card">
+        <h2 id="add-title"></h2>
+        <div class="field">
+          <label id="lbl-category" for="f-category"></label>
+          <select id="f-category"></select>
+        </div>
+        <div class="field">
+          <label id="lbl-type" for="f-type"></label>
+          <select id="f-type"></select>
+        </div>
+        <div class="field">
+          <label id="lbl-arabic" for="f-arabic"></label>
+          <input id="f-arabic" type="text" dir="rtl" lang="ar" />
+        </div>
+        <div class="field">
+          <label id="lbl-chinese" for="f-chinese"></label>
+          <input id="f-chinese" type="text" dir="ltr" lang="zh-CN" />
+        </div>
+        <div class="field">
+          <label id="lbl-english" for="f-english"></label>
+          <input id="f-english" type="text" dir="ltr" lang="en" />
+        </div>
+        <div class="field">
+          <label id="lbl-pinyin" for="f-pinyin"></label>
+          <input id="f-pinyin" type="text" dir="ltr" />
+        </div>
+        <div class="field">
+          <label id="lbl-tags" for="f-tags"></label>
+          <input id="f-tags" type="text" dir="ltr" />
+        </div>
+        <div class="modal-actions">
+          <button id="add-cancel" class="btn-ghost"></button>
+          <button id="add-save" class="btn-primary"></button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Big-display overlay -->
+    <div id="big-display" class="big-display" hidden>
+      <button class="big-close icon-btn" aria-label="close">✕</button>
+      <div class="big-content">
+        <div class="big-chinese" lang="zh-CN" dir="ltr"></div>
+        <div class="big-pinyin" lang="zh-Latn" dir="ltr"></div>
+        <div class="big-arabic" lang="ar" dir="rtl"></div>
+        <div class="big-english" lang="en" dir="ltr"></div>
+        <div class="big-actions">
+          <button class="big-speak big-speak-zh"></button>
+          <button class="big-speak big-speak-ar"></button>
+          <button class="big-speak big-speak-en"></button>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
